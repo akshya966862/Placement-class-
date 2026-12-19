@@ -1,0 +1,34 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class communication
+{
+public:
+    string VOC;
+    string lang;
+    string hardges;
+    int sove;
+
+    void display()
+    {
+        cout << "VOC: " << VOC << endl;
+        cout << "Language: " << lang << endl;
+        cout << "Hardges: " << hardges << endl;
+        cout << "Sove: " << sove << endl;
+    }
+};
+
+int main()
+{
+    communication p;
+
+    p.VOC = "Communication";
+    p.lang = "C";
+    p.hardges = "I";
+    p.sove = 2;
+
+    p.display();
+
+    return 0;
+}
