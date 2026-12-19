@@ -1,0 +1,28 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class College
+{
+public:
+    int Rollno;
+
+    College()
+    {
+        cout << "Welcome to college";
+    }
+
+    ~College()
+    {
+        cout << "Destructor is created";
+    }
+};
+
+int main()
+{
+    College c[3];
+
+    cout << "Thank you";
+
+    return 0;
+}
