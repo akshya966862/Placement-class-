@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+
+class Student
+{
+public:
+    Student()
+    {
+        cout << "Default Constructor" << endl;
+    }
+
+    Student(int a)
+    {
+        cout << "Value: " << a << endl;
+    }
+
+    Student(int a, int b)
+    {
+        cout << "Sum: " << a + b << endl;
+    }
+};
+
+int main()
+{
+    Student s1;
+    Student s2(10);
+    Student s3(10, 20);
+
+    return 0;
+}
