@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+struct address {
+    int pincode;
+    char city[20];
+};
+
+struct employee {
+    int employee_id;
+    struct address ad;
+};
+
+int main() {
+    struct employee e = {1480, {60710, "Villupuram"}};
+
+    printf("Employee ID: %d\n", e.employee_id);
+    printf("City: %s\n", e.ad.city);
+    printf("Pincode: %d\n", e.ad.pincode);
+
+    return 0;
+}
