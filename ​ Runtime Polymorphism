@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+class Animal {
+public:
+    virtual void sound() {
+        cout << "animal sound" << endl;
+    }
+};
+
+class Cow : public Animal {
+public:
+    void sound() override {
+        cout << "moo" << endl;
+    }
+};
+
+int main() {
+    Animal* ptr;
+    Cow c;
+    ptr = &c;
+    ptr->sound();
+    return 0;
+}
