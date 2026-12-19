@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main() {
+    int units, type;
+    float bill;
+
+    scanf("%d %d", &units, &type);
+
+    if (type == 1) {
+        if (units <= 100) {
+            bill = units * 2;
+        } else {
+            bill = units * 4;
+        }
+        printf("Bill = %.2f", bill);
+    } else if (type == 2) {
+        if (units <= 100) {
+            bill = units * 5;
+        } else {
+            bill = units * 8;
+        }
+        printf("Bill = %.2f", bill);
+    } else {
+        printf("Invalid Condition");
+    }
+
+    return 0;
+}
